@@ -4,13 +4,16 @@ I’m **Jawad Ahmed**, a passionate **Software Engineering Student**.
 Positive, adaptable, and innovative problem-solver with a strong understanding of software development principles.  
 
 
-### 🧠 About Me
 - 🌱 Currently learning advanced Django and FastAPI development.  
 - 🧩 Interested in backend systems, AI integrations, and full-stack solutions.  
 - 💬 Ask me about Python, Databases, and API development.  
 - ⚡ Fun fact: I love solving real-world problems with simple and smart code.  
 
-### 🌐 Connect With Me
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" width="400"/>
+</p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/jawad-ahmed-745-/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -23,11 +26,3 @@ Positive, adaptable, and innovative problem-solver with a strong understanding o
   </a>
 </p>
 
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" width="400"/>
-</p>
-
-
-⭐ **“Code. Learn. Grow.”**  
-*— Jawad Ahmed*
